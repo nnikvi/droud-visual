@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "me.droud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyMixin", "AspectMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
