@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "droudvisual",
+  "version": "1.0",
+  "name": "Droud Visual",
+  "environment": "client",
+  "entrypoints": { "client": ["me.droud.Droud"] },
+  "mixins": ["droud.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabric-api": "*" }
+}
